@@ -1,0 +1,101 @@
+from pathlib import Path
+
+html = """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Practical Task 7.2 - Creating a GitHub Repository</title>
+<style>
+    * { box-sizing: border-box; }
+    body {
+        margin: 0;
+        background: #f2f4f8;
+        font-family: Arial, Helvetica, sans-serif;
+        color: #111;
+    }
+    .page {
+        width: min(1200px, 94vw);
+        margin: 30px auto;
+        background: white;
+        border: 2px solid #1d2b68;
+        box-shadow: 0 8px 25px rgba(0,0,0,.12);
+    }
+    .header {
+        background: #1d2b68;
+        color: white;
+        padding: 22px 28px;
+        font-size: clamp(26px, 4vw, 42px);
+        font-weight: 700;
+        letter-spacing: .3px;
+    }
+    .content {
+        padding: 28px 34px 34px;
+    }
+    h1 {
+        margin: 0 0 22px;
+        font-size: clamp(25px, 3vw, 36px);
+    }
+    ol {
+        margin: 0;
+        padding-left: 42px;
+    }
+    li {
+        font-size: clamp(18px, 2vw, 26px);
+        line-height: 1.45;
+        margin: 9px 0;
+        padding-left: 8px;
+    }
+    code {
+        background: #eef1f7;
+        padding: 2px 7px;
+        border-radius: 5px;
+        font-family: Consolas, monospace;
+    }
+    .green { color: #159447; font-weight: 600; }
+    .purple { color: #762b91; font-weight: 600; }
+    .note {
+        margin-top: 24px;
+        padding: 14px 18px;
+        background: #f5f7fb;
+        border-left: 5px solid #1d2b68;
+        font-size: 18px;
+    }
+    @media print {
+        body { background: white; }
+        .page { width: 100%; margin: 0; box-shadow: none; }
+    }
+</style>
+</head>
+<body>
+<div class="page">
+    <div class="header">PRACTICAL TASK 7.2</div>
+    <div class="content">
+        <h1>Steps for creating a repository</h1>
+        <ol>
+            <li>Log in to <code>https://github.com</code></li>
+            <li>Click the “+” icon at the top-right corner</li>
+            <li>Select “New repository”</li>
+            <li>Type a repository name (e.g., <code>my-first-repo</code>)</li>
+            <li>Add a short description (e.g., <code>My first GitHub project</code>)</li>
+            <li>Choose <strong>Public</strong></li>
+            <li>Check the box: “Add a README file”</li>
+            <li>Click “Create repository”</li>
+            <li>(Optional) Click “Add file” or “Upload files”</li>
+            <li>Upload a file like <span class="green">hello.txt</span> or <span class="purple">aboutme.md</span></li>
+            <li>Click “Commit changes” to save the file</li>
+            <li>Copy the URL of your repository</li>
+            <li>Share the link with your teacher</li>
+        </ol>
+        <div class="note">
+            <strong>Tip:</strong> Check each step carefully before moving to the next step.
+        </div>
+    </div>
+</div>
+</body>
+</html>
+"""
+
+path = Path("/mnt/data/practical_task_7_2_github.html")
+path.write_text(html, encoding="utf-8")
+print(f"Created: {path}")
